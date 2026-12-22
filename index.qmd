@@ -26,7 +26,7 @@ Ric is also a painter. His abstract canvases are thick with texture and saturate
 
 ::: {.grid .home-links}
 ::: {.g-col-12 .g-col-md-4}
-[![](images/bonsai/placeholder-tree-3.svg){.nolightbox fig-alt=""}](bonsai.qmd)
+[![](images/bonsai/temp-tree-2.jpg){.nolightbox fig-alt=""}](bonsai.qmd)
 [Bonsai](bonsai.qmd)
 :::
 ::: {.g-col-12 .g-col-md-4}
