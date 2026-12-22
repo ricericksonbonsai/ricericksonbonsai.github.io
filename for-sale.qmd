@@ -6,12 +6,12 @@ listing:
     contents: data/sale-trees.yml
     template: _templates/sale.ejs.md
     template-params:
-      email: EMAIL_ADDRESS
+      email: ricericksonbonsai@gmail.com
   - id: sale-paintings
     contents: data/sale-paintings.yml
     template: _templates/sale.ejs.md
     template-params:
-      email: EMAIL_ADDRESS
+      email: ricericksonbonsai@gmail.com
 ---
 
 PLACEHOLDER how buying works: email first, then pickup or shipping, and payment.

@@ -11,7 +11,7 @@ about:
   links:
     - icon: envelope
       text: Email
-      href: mailto:EMAIL_ADDRESS
+      href: mailto:ricericksonbonsai@gmail.com
 ---
 
 ::: {#intro}
