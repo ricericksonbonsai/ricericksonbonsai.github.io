@@ -1,0 +1,35 @@
+- title: "PLACEHOLDER tree 1"
+  code: "T01"
+  image: images/for-sale/placeholder-tree-1.svg
+  alt: "PLACEHOLDER what the photo shows"
+  facts: "PLACEHOLDER species, age, height, pot"
+  description: "PLACEHOLDER description"
+  price: "$000"
+  status: available
+
+- title: "PLACEHOLDER tree 2"
+  code: "T02"
+  image: images/for-sale/placeholder-tree-2.svg
+  alt: "PLACEHOLDER what the photo shows"
+  facts: "PLACEHOLDER species, age, height, pot"
+  description: "PLACEHOLDER description"
+  price: "$000"
+  status: available
+
+- title: "PLACEHOLDER tree 3"
+  code: "T03"
+  image: images/for-sale/placeholder-tree-3.svg
+  alt: "PLACEHOLDER what the photo shows"
+  facts: "PLACEHOLDER species, age, height, pot"
+  description: "PLACEHOLDER description"
+  price: "$000"
+  status: reserved
+
+- title: "PLACEHOLDER tree 4"
+  code: "T04"
+  image: images/for-sale/placeholder-tree-4.svg
+  alt: "PLACEHOLDER what the photo shows"
+  facts: "PLACEHOLDER species, age, height, pot"
+  description: "PLACEHOLDER description"
+  price: "$000"
+  status: sold

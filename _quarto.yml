@@ -1,0 +1,34 @@
+project:
+  type: website
+  render:
+    - "*.qmd"
+  resources:
+    - "images/**"
+
+website:
+  title: "Ric Erickson Bonsai"
+  description: "Bonsai and paintings by Ric Erickson."
+  site-url: https://ricericksonbonsai.github.io
+  image: images/home/portrait.svg
+  search: false
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: bonsai.qmd
+        text: Bonsai
+      - href: art.qmd
+        text: Art
+      - href: for-sale.qmd
+        text: For Sale
+      - href: contact.qmd
+        text: Contact
+  page-footer:
+    left: "© 2026 Ric Erickson"
+    right: "[Contact](contact.qmd)"
+
+format:
+  html:
+    theme: [cosmo, theme.scss]
+    toc: false
+    lightbox: true

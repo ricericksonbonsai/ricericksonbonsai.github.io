@@ -1,0 +1,27 @@
+---
+title: "For Sale"
+page-layout: full
+listing:
+  - id: sale-trees
+    contents: data/sale-trees.yml
+    template: _templates/sale.ejs.md
+    template-params:
+      email: EMAIL_ADDRESS
+  - id: sale-paintings
+    contents: data/sale-paintings.yml
+    template: _templates/sale.ejs.md
+    template-params:
+      email: EMAIL_ADDRESS
+---
+
+PLACEHOLDER how buying works: email first, then pickup or shipping, and payment.
+
+## Trees
+
+::: {#sale-trees}
+:::
+
+## Paintings
+
+::: {#sale-paintings}
+:::

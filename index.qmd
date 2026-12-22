@@ -1,0 +1,36 @@
+---
+title: "Ric Erickson"
+page-layout: full
+image: images/home/portrait.svg
+about:
+  id: intro
+  template: trestles
+  image-width: 18rem
+  image-shape: rounded
+  image-alt: "Portrait of Ric Erickson"
+  links:
+    - icon: envelope
+      text: Email
+      href: mailto:EMAIL_ADDRESS
+---
+
+::: {#intro}
+PLACEHOLDER bio, first paragraph: who Ric is and how he came to bonsai.
+
+PLACEHOLDER bio, second paragraph: his painting, and how the two connect.
+:::
+
+::: {.grid .home-links}
+::: {.g-col-12 .g-col-md-4}
+[![](images/bonsai/placeholder-tree-3.svg){.nolightbox fig-alt=""}](bonsai.qmd)
+[Bonsai](bonsai.qmd)
+:::
+::: {.g-col-12 .g-col-md-4}
+[![](images/art/placeholder-painting-3.svg){.nolightbox fig-alt=""}](art.qmd)
+[Art](art.qmd)
+:::
+::: {.g-col-12 .g-col-md-4}
+[![](images/for-sale/placeholder-tree-2.svg){.nolightbox fig-alt=""}](for-sale.qmd)
+[For sale](for-sale.qmd)
+:::
+:::

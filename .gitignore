@@ -1,0 +1,7 @@
+/.quarto/
+/_site/
+/.venv/
+/photos-inbox/
+/PLAN.md
+.DS_Store
+__pycache__/

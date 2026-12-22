@@ -1,0 +1,35 @@
+- title: "PLACEHOLDER painting 1"
+  image: images/art/placeholder-painting-1.svg
+  alt: "PLACEHOLDER what the photo shows"
+  facts: "PLACEHOLDER medium, size, year"
+  description: "PLACEHOLDER description"
+
+- title: "PLACEHOLDER painting 2"
+  image: images/art/placeholder-painting-2.svg
+  alt: "PLACEHOLDER what the photo shows"
+  facts: "PLACEHOLDER medium, size, year"
+  description: "PLACEHOLDER description"
+
+- title: "PLACEHOLDER painting 3"
+  image: images/art/placeholder-painting-3.svg
+  alt: "PLACEHOLDER what the photo shows"
+  facts: "PLACEHOLDER medium, size, year"
+  description: "PLACEHOLDER description"
+
+- title: "PLACEHOLDER painting 4"
+  image: images/art/placeholder-painting-4.svg
+  alt: "PLACEHOLDER what the photo shows"
+  facts: "PLACEHOLDER medium, size, year"
+  description: "PLACEHOLDER description"
+
+- title: "PLACEHOLDER painting 5"
+  image: images/art/placeholder-painting-5.svg
+  alt: "PLACEHOLDER what the photo shows"
+  facts: "PLACEHOLDER medium, size, year"
+  description: "PLACEHOLDER description"
+
+- title: "PLACEHOLDER painting 6"
+  image: images/art/placeholder-painting-6.svg
+  alt: "PLACEHOLDER what the photo shows"
+  facts: "PLACEHOLDER medium, size, year"
+  description: "PLACEHOLDER description"

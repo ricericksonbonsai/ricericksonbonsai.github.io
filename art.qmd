@@ -1,0 +1,13 @@
+---
+title: "Art"
+page-layout: full
+listing:
+  id: art
+  contents: data/art.yml
+  template: _templates/gallery.ejs.md
+---
+
+PLACEHOLDER one-sentence introduction.
+
+::: {#art}
+:::

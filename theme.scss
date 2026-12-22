@@ -1,0 +1,57 @@
+/*-- scss:defaults --*/
+@import url('https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Young+Serif&display=swap');
+
+$pine: #1f2d27;      // text, navbar
+$glaze: #2b5f7e;     // links and buttons: blue glazed-pot colour
+$bench: #eceeea;     // panel behind photos on sale cards
+$paper: #fbfcfa;     // page background
+$stone: #5b665f;     // secondary text
+
+$body-bg: $paper;
+$body-color: $pine;
+$link-color: $glaze;
+$primary: $glaze;
+$navbar-bg: $pine;
+$navbar-fg: #e6ebe7;
+$navbar-hl: #ffffff;
+$footer-bg: $paper;
+$footer-fg: $stone;
+$font-family-sans-serif: 'Figtree', system-ui, sans-serif;
+$headings-font-family: 'Young Serif', Georgia, serif;
+$headings-font-weight: 400;
+$web-font-path: false; // stop cosmo loading a font we do not use
+$font-size-root: 18px;
+
+/*-- scss:rules --*/
+h1, h2, h3, .title { font-weight: 400 !important; }
+.navbar-title { font-family: $headings-font-family; }
+
+/* Bonsai and Art: columns keep every photo at its own proportions, uncropped */
+.gallery { columns: 3 17rem; column-gap: 1.75rem; margin-top: 1.5rem; }
+.gallery .piece { break-inside: avoid; padding-bottom: 2.25rem; }
+.gallery img { width: 100%; height: auto; display: block; }
+.piece-photo, .sale-photo { margin-bottom: .7rem; }
+.piece-photo p, .sale-photo p, .piece-photo figure, .sale-photo figure { margin: 0; }
+
+.piece-name { font-family: $headings-font-family; font-size: 1.15rem; line-height: 1.3; margin: 0; padding: 0; border: 0; }
+.piece-facts { color: $stone; font-size: .9rem; margin: .15rem 0 0; }
+.piece-text { margin: .4rem 0 0; }
+
+/* For Sale: equal cards so prices line up and can be compared */
+.sale-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(17rem, 100%), 1fr)); gap: 2.25rem 1.75rem; margin: 1.25rem 0 3rem; }
+.sale-card { display: flex; flex-direction: column; }
+.sale-photo { display: block; background: $bench; padding: .75rem; }
+.sale-photo img { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: contain; }
+.sale-foot { display: flex; justify-content: space-between; align-items: center; gap: 1rem; margin-top: auto; padding-top: .8rem; }
+.price { font-weight: 600; font-size: 1.15rem; }
+.sale-card.is-sold .sale-photo img { opacity: .55; }
+.sale-card.is-sold .price { color: $stone; }
+
+.home-links { margin: 3rem 0; }
+.home-links p { margin-bottom: .4rem; font-size: 1.1rem; }
+div.quarto-about-trestles .about-image { max-width: 100%; }
+.home-links img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+
+a:focus-visible { outline: 3px solid $glaze; outline-offset: 3px; }
+
+@media (max-width: 575px) { .navbar-title { font-size: 1.05rem; } }
